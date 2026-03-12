@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Bootstrap Page</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body{
+    background:#f1f3f5;
+    font-family: system-ui, sans-serif;
+}
+
+.main-container{
+    max-width:1400px;
+}
+
+.content-box{
+    background:white;
+    border-radius:8px;
+    padding:20px;
+}
+
+.sidebar-card{
+    border-radius:12px;
+}
+
+.logo-img{
+    width:120px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav id="navbar-example2" class="sticky-top navbar navbar-expand-lg bg-body-tertiary px-3 mb-3">
+<div class="container-fluid main-container">
+
+
+
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="navbarNav">
+
+<ul class="navbar-nav me-auto">
+
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+Introduction
+</a>
+
+<ul class="dropdown-menu">
+<li><a class="dropdown-item" href="#intro">Introduction to Bootstrap</a></li>
+<li><a class="dropdown-item" href="#grid">Grid System and Responsiveness</a></li>
+<li><hr class="dropdown-divider"></li>
+<li><a class="dropdown-item" href="#components">Pre-styled Components</a></li>
+<li><a class="dropdown-item" href="#plugins">JavaScript Plugin Support</a></li>
+</ul>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#start">Getting Started</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#author">Author</a>
+</li>
+
+</ul>
+
+</div>
+</div>
+</nav>
+
+
+<!-- Main Content -->
+<div 
+class="container-fluid main-container mt-3"
+data-bs-spy="scroll"
+data-bs-target="#navbar-example2"
+data-bs-smooth-scroll="true"
+tabindex="0"
+>
+
+<div class="row">
+
+<!-- Left Content -->
+<div class="col-md-8 mb-5">
+<div class="content-box shadow-sm">
+
+<h1>Bootstrap</h1>
+
+<h2 id="intro">Introduction to Bootstrap</h2>
+<p>
+Bootstrap is a popular front-end framework for developing responsive and mobile-first websites and web applications.
+Initially developed by Mark Otto and Jacob Thornton at Twitter, it was released as an open-source project in 2011.
+Bootstrap provides developers with a comprehensive set of HTML, CSS, and JavaScript components,
+allowing for the rapid creation of sleek and user-friendly interfaces.
+</p>
+
+<hr>
+
+<h2 id="grid">Grid System and Responsiveness</h2>
+<p>
+At its core, Bootstrap utilizes a grid system based on a 12-column layout, offering developers a flexible and
+responsive structure for organizing content across various screen sizes and devices. This grid system simplifies
+the process of creating responsive designs, enabling websites to adapt seamlessly to desktops, tablets,
+and mobile phones without the need for extensive custom coding.
+</p>
+
+<hr>
+
+<h2 id="components">Pre-styled Components and Utilities</h2>
+<p>
+One of the key features of Bootstrap is its extensive collection of pre-styled components and utilities,
+including navigation bars, buttons, forms, and typography. These components are designed with modern web
+design principles in mind, providing developers with a consistent and aesthetically pleasing toolkit for building
+visually appealing interfaces. Moreover, Bootstrap's modular architecture allows developers to customize and extend
+its functionality to suit the specific requirements of their projects.</p>
+
+<hr>
+
+<h2 id="plugins">JavaScript Plugin Support</h2>
+<p>
+Bootstrap also includes robust support for JavaScript plugins, such as modals, carousels, and tooltips, which enhance
+the interactivity and user experience of web applications. These plugins are easy to integrate into Bootstrap-based
+projects and are thoroughly documented, making it straightforward for developers to incorporate advanced functionality
+into their designs.
+</p>
+
+<hr>
+
+<h2>Active Community and Ecosystem</h2>
+<p>
+In addition to its rich set of features and components, Bootstrap boasts a vibrant and active community of developers
+who contribute plugins, themes, and extensions to the framework. This collaborative ecosystem fosters innovation and enables
+developers to leverage the collective expertise of the Bootstrap community to create cutting-edge web experiences.
+As a result, Bootstrap continues to be one of the most widely used front-end frameworks in the web development industry,
+powering millions of websites and applications across the globe.
+</p>
+
+<hr>
+
+<h3 id="start">Getting started</h3>
+
+<pre class="bg-light p-3 rounded">
+    &lt;!doctype html&gt;
+    &lt;html lang="en"&gt;
+        &lt;head&gt;
+            &lt;meta charset="utf-8"&gt;
+            &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+            &lt;title&gt;Bootstrap demo&lt;/title&gt;
+            &lt;link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous"&gt;
+        &lt;/head&gt;
+        &lt;body&gt;
+            &lt;h1&gt;Hello, world!&lt;/h1&gt;
+            &lt;script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"&gt;&lt;/script&gt;
+        &lt;/body&gt;
+    &lt;/html&gt;
+</pre>
+
+<hr>
+<h3 id="author">Author</h3>
+<p><mark>
+Marija Soboleva P23-1
+</mark></p>
+
+</div>
+</div>
+
+<!-- Right Sidebar -->
+
+<div class="col-md-3">
+
+<div class="card sidebar-card shadow-sm">
+
+<div class="card-header bg-primary text-white fw-bold">
+Bootstrap
+</div>
+
+<div class="card-body text-center">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Bootstrap_logo.svg/1200px-Bootstrap_logo.svg.png"
+class="logo-img mb-3"
+alt="Bootstrap logo"
+style="width: 200px; height: auto;">
+
+ <table class="table table-sm table-borderless text-start">
+<tr><td><strong>Original authors</strong></td></tr>
+    <tr><td>Mark Otto, Jacob Thornton, and contributors</td></tr>
+<tr><td><strong>Developer</strong></td></tr>
+    <tr><td>Bootstrap Core Team</td></tr>
+<tr><td><strong>Initial release</strong></td></tr>
+    <tr><td>2011</td></tr>
+<tr><td><strong>Stable release</strong></td></tr>
+    <tr><td>v5.3.8</td></tr>
+<tr><td><strong>Written in</strong></td></tr>
+    <tr><td>HTML, CSS, JavaScript, Less, Sass</td></tr>
+<tr><td><strong>License</strong></td></tr>
+    <tr><td>MIT License</td></tr>
+<tr><td><strong>Website</strong></td></tr>
+    <tr><td><a href="https://getbootstrap.com">getbootstrap.com</a></td></tr>
+</table>
+
+</div>
+</div>
+
+</div>
+
+</div>
+</div>
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
